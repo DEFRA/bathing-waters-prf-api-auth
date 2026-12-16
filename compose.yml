@@ -23,7 +23,7 @@ services:
 
   ################################################################################
 
-  cdp-node-backend-no-db-template:
+  bathing-waters-prf-api-auth:
     build:
       context: .
       target: development
